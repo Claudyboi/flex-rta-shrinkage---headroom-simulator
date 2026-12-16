@@ -1,0 +1,6 @@
+{
+  "name": "Flex RTA Shrinkage & Headroom Simulator",
+  "description": "100% client-side Workforce/RTA shrinkage calculator and strict <50% headroom simulator for 05:00-00:00 EST operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
